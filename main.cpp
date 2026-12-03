@@ -31,18 +31,36 @@ void sum_pair() {
     (void)total;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int mellow_canyon();
-extern "C" void quiet_summit();
-extern "C" void clever_lantern();
-extern "C" void serene_boulder();
+extern "C" void still_beacon();
+extern "C" void ivory_thicket();
+extern "C" void cobalt_meadow();
 
 int main() {
     integer_sqrt();
     digit_product();
     sum_squares();
     sum_pair();
-    quiet_summit();
-    clever_lantern();
-    serene_boulder();
+    digit_sum();
+    double_value();
+    still_beacon();
+    ivory_thicket();
+    cobalt_meadow();
     return mellow_canyon();
 }
